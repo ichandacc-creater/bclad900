@@ -14,7 +14,7 @@
 <body class="profile-home blink-home">
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="home.html"><img src="images/logo.png" alt="Cladding Investments Logo" style="height:130px;width:auto"></a>
+      <a class="logo" href="home.html"><img src="images/logo.png" alt="Cladding Investments Logo"></a>
       <button type="button" id="nav-toggle" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
@@ -36,17 +36,10 @@
           <h1>Cladding Investments</h1>
           <p>Building the future through modern construction, rehabilitation and integrated infrastructure services for laboratories, kitchens, plumbing, electrical systems and gas line installations.</p>
           <div class="hero-actions">
-            <a href="about.html" class="btn primary">Learn More</a>
+            <a href="contact.html" class="btn primary home-quote-action">Request a Quote</a>
             <a href="projects.html" class="btn secondary">View Projects</a>
-            <a href="contact.html" class="btn secondary">Request Quote</a>
+            <a href="about.html" class="home-about-action">Learn more <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
           </div>
-          <p class="hero-highlights-label">Core capabilities</p>
-          <ul class="hero-badges">
-            <li>Laboratory & Laboratory Rehab</li>
-            <li>Kitchen Modernization</li>
-            <li>Electrical & Plumbing Systems</li>
-            <li>Gas Line Installation</li>
-          </ul>
         </div>
         <div class="hero-panel">
           <div class="hero-panel-card">
@@ -71,6 +64,16 @@
         </div>
       </div>
     </section>
+
+    <nav class="capability-strip" aria-label="Core capabilities">
+      <div class="container capability-strip-inner">
+        <h2>Core capabilities</h2>
+        <a href="#capability-labs"><i class="fas fa-flask" aria-hidden="true"></i><span>Laboratories</span></a>
+        <a href="#capability-facilities"><i class="fas fa-building" aria-hidden="true"></i><span>Facilities</span></a>
+        <a href="#capability-systems"><i class="fas fa-plug" aria-hidden="true"></i><span>Building systems</span></a>
+        <a href="#capability-supplies"><i class="fas fa-gears" aria-hidden="true"></i><span>Equipment & supply</span></a>
+      </div>
+    </nav>
 
     <section class="profile-overview container">
       <div class="overview-brand">
@@ -140,7 +143,7 @@
         <p>From laboratory fit-outs and rehabilitation to kitchen upgrades, electrical and plumbing systems, and essential equipment supply, we support institutions and commercial clients with dependable delivery.</p>
       </div>
       <div class="service-panels">
-        <article class="service-panel service-panel-feature red-panel">
+        <article class="service-panel service-panel-feature red-panel" id="capability-labs">
           <div class="slideshow-container">
             <img src="images/Nsobe%20project%20(1).jpg" alt="Nsobe lab project 1" class="service-image slideshow-image" style="animation-delay: 0s;">
             <img src="images/Nsobe%20project%20(2).jpeg" alt="Nsobe lab project 2" class="service-image slideshow-image" style="animation-delay: 6.6s;">
@@ -154,7 +157,7 @@
             <p>Modern, durable lab environments designed for performance, safety and long-term use.</p>
           </div>
         </article>
-        <article class="service-panel service-panel-split blue-panel">
+        <article class="service-panel service-panel-split blue-panel" id="capability-facilities">
           <div class="slideshow-container">
             <img src="images/computer (1).jpg" alt="Computer Laboratory" class="service-image slideshow-image" style="animation-delay: 0s;">
             <img src="images/kitchen.jpg" alt="Modern Kitchen" class="service-image slideshow-image" style="animation-delay: 8.3s;">
@@ -166,7 +169,7 @@
             <p>Practical spaces built to support teaching, operations and everyday use.</p>
           </div>
         </article>
-        <article class="service-panel service-panel-split slideshow-panel">
+        <article class="service-panel service-panel-split slideshow-panel" id="capability-systems">
           <div class="slideshow-container">
             <img src="images/SYSTEMS.jpg" alt="Systems Installation" class="service-image slideshow-image-3" style="animation-delay: 0s;">
             <img src="images/gas installation.jpg" alt="Gas Installation" class="service-image slideshow-image-3" style="animation-delay: 5s;">
@@ -178,7 +181,7 @@
             <p>Integrated infrastructure works that keep facilities running smoothly and safely.</p>
           </div>
         </article>
-        <article class="service-panel service-panel-split slideshow-panel">
+        <article class="service-panel service-panel-split slideshow-panel" id="capability-supplies">
           <div class="slideshow-container">
             <img src="images/sparepart1.jpg" alt="Spares 1" class="service-image slideshow-image" style="animation-delay: 0s;">
             <img src="images/spare part 2.jpg" alt="Spares 2" class="service-image slideshow-image" style="animation-delay: 5s;">

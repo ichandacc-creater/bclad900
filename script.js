@@ -1,5 +1,23 @@
 // Safe DOM queries and small UI helpers
 document.addEventListener('DOMContentLoaded', () => {
+  const pageBody = document.body;
+  const updateHeaderTransparency = () => {
+    pageBody.classList.toggle('is-scrolled', window.scrollY > 24);
+  };
+
+  updateHeaderTransparency();
+  window.addEventListener('scroll', updateHeaderTransparency, { passive: true });
+
+  if (pageBody.classList.contains('index-home')) {
+    let isFirstVisit = true;
+    try {
+      isFirstVisit = localStorage.getItem('cladding-index-intro-seen') !== 'true';
+      if (isFirstVisit) localStorage.setItem('cladding-index-intro-seen', 'true');
+    } catch (error) {}
+
+    if (isFirstVisit) requestAnimationFrame(() => pageBody.classList.add('intro-motion'));
+  }
+
   // Hero slider (presentation-style with controls)
   const hero = document.querySelector('.hero');
   const slides = document.querySelectorAll('.hero .slides img, .hero .slides video');
